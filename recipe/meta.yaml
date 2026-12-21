@@ -3,7 +3,7 @@
 
 package:
   name: r-aws.ec2metadata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3198766531abb30852d571e49418b999b043d11fe1db41f93922cf72e4e2c3e4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
